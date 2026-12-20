@@ -32,10 +32,7 @@ I enjoy turning ideas into real projects, writing clean code, and continuously i
 
 ### Selected Work
 
-- 💼 [Personal Portfolio](https://ahmed-reda-dev.vercel.app/)
-- 📄 [Now CV — Resume Builder](https://now-cv.vercel.app/)
-- 🗺️ [Become a Coder — Developer Roadmaps](https://become-a-coder.vercel.app/)
-- 🎬 [ssDown — Video Downloader](https://ssdown.vercel.app/)
+- **Golden Glaze Donuts** — Built a full-stack Arabic RTL e-commerce platform for a donut shop, featuring product management, shopping cart, checkout, order management, customer dashboard, cash and InstaPay payments, and Telegram notifications.
 
 ### Socials
 
